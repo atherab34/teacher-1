@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ملف الإنجاز الإلكتروني للمعلم والمعلمة</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--c:#0e9aa7;--bg:#f3f8f9;--cd:#fff;--tx:#12323a;--mu:#5d7479;--bd:#dbe7ea;--c2:color-mix(in srgb,var(--c) 11%,var(--cd));box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1a1d;--cd:#16262a;--tx:#e6f2f3;--mu:#9ab0b4;--bd:#25393e}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.8 Tajawal,Tahoma,Arial,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--cd);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:8px;padding:8px 16px}
+header b{flex:1;color:var(--c);font-weight:800}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--cd);color:var(--tx);border-radius:10px;padding:6px 14px;transition:.2s;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{border-color:var(--c);color:var(--c)}
+.p{background:var(--c);color:#fff;border-color:var(--c)}.p:hover{color:#fff;opacity:.9}
+.ed .tg{background:var(--c);color:#fff}
+main{max-width:1080px;margin:auto;padding:24px 16px 90px;animation:f .4s}
+@keyframes f{from{opacity:0;transform:translateY(8px)}}
+.hero{background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 55%,#0b3a44));color:#fff;border-radius:24px;padding:36px 24px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.ph{width:140px;height:140px;border-radius:50%;background:#ffffff30 center/cover;border:4px solid #fff;display:grid;place-items:center;font-size:48px;flex:none}
+.hero h1{margin:0;font-size:1.1rem;font-weight:500;opacity:.9}.hero h2{margin:4px 0;font-size:2rem;font-weight:800}
+.hero p{margin:4px 0;max-width:640px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.tags span{background:#ffffff26;border-radius:20px;padding:2px 14px;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:24px}
+.scw{position:relative}.sc{display:block;background:var(--cd);border:1px solid var(--bd);border-radius:18px;padding:18px;text-decoration:none;color:inherit;transition:.25s;height:100%}
+.sc:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 8px 24px #0e9aa722}
+.sc i{font-style:normal;font-size:30px;display:grid;place-items:center;width:54px;height:54px;border-radius:14px;background:var(--c2);margin-bottom:8px}
+.sc b{display:block}.sc small{color:var(--mu)}
+.ctl{display:none;gap:4px;position:absolute;top:6px;left:6px}.ed .ctl{display:flex}
+.ctl button{padding:0 8px;font-size:.8rem}
+h3.t{font-size:1.7rem;margin:6px 0}.mu{color:var(--mu)}
+.bc a{color:var(--c);text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:18px;padding:18px;border-top:4px solid var(--c)}
+.card h4{margin:0;font-size:1.1rem;display:flex;justify-content:space-between;gap:8px}
+.evs{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:12px}
+.ev{margin:0;background:var(--c2);border-radius:12px;overflow:hidden;font-size:.85rem}
+.ev .m{height:100px;display:grid;place-items:center;font-size:34px;cursor:pointer;background:center/cover;text-decoration:none;color:inherit;width:100%}
+.ev figcaption{padding:6px 8px}.ev small{display:block;color:var(--mu);line-height:1.4}
+.empty{border:2px dashed var(--bd);border-radius:12px;padding:14px;text-align:center;color:var(--mu);margin-top:12px;font-size:.9rem}
+.add{display:none;gap:6px;flex-wrap:wrap;margin-top:10px}.ed .add{display:flex}
+.add button{font-size:.85rem;padding:4px 10px;border-style:dashed;color:var(--c)}
+.ed [data-p]{outline:1px dashed var(--c);outline-offset:2px;border-radius:4px;min-width:30px;display:inline-block}
+.ed2{display:none}.ed .ed2{display:inline-block}
+.nv{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
+#up{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:16px;border-radius:50%;width:46px;height:46px;padding:0;box-shadow:0 4px 14px #0003}
+#md,#lb{position:fixed;inset:0;background:#000b;z-index:50;display:grid;place-items:center;padding:16px}
+#md[hidden],#lb[hidden]{display:none}
+.box{background:var(--cd);border-radius:18px;padding:22px;width:min(460px,100%);max-height:90vh;overflow:auto}
+.box input,.box textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--bd);border-radius:10px;margin:6px 0;background:var(--bg);color:var(--tx)}
+#lb img,#lb embed{max-width:100%;max-height:90vh;border-radius:12px;background:#fff}#lb embed{width:min(900px,100%);height:88vh}
+#dr{position:fixed;top:0;bottom:0;right:0;width:min(300px,85vw);background:var(--cd);z-index:30;padding:70px 14px 20px;overflow:auto;transform:translateX(100%);transition:.3s;box-shadow:-4px 0 20px #0003}
+#dr.o{transform:none}#dr a{display:block;padding:8px 12px;border-radius:10px;color:inherit;text-decoration:none}#dr a:hover,#dr a.on{background:var(--c2);color:var(--c)}
+#ts{position:fixed;bottom:80px;right:50%;transform:translateX(50%);background:#222;color:#fff;border-radius:20px;padding:6px 18px;z-index:60}
+header{flex-wrap:wrap}#sv{font-size:.8rem;color:var(--mu)}
+label{display:block;margin:8px 0;font-weight:500}
+label input,label textarea,label select{width:100%;font:inherit;padding:8px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.two{grid-template-columns:1fr}}
+#pv,#rp{width:min(820px,100%);height:75vh;border:1px solid var(--bd);border-radius:12px;background:#fff;display:block;margin:12px auto}
+.lbt{display:flex;gap:8px;margin-bottom:8px}.th{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.th img{height:60px;border-radius:8px}
+</style>
+</head>
+<body>
+<header><button id="mb" data-act="menu" aria-label="القائمة">☰</button><b>ملف الإنجاز الإلكتروني</b><span id="sv"></span><a class="btn" href="#home">🏠 الرئيسية</a><button class="tg" data-act="edit">✏️ وضع التعديل</button><button data-act="set" aria-label="الإعدادات">⚙️</button></header>
+<nav id="dr"></nav><main id="m"></main>
+<button id="up" class="p" data-act="top" aria-label="للأعلى">↑</button>
+<div id="md" hidden></div><div id="lb" hidden></div><input type="file" id="fi" hidden>
+<script>
+const K='teacher-portfolio-v1',$=s=>document.querySelector(s),uid=()=>'n'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const D=[
+['s1','👋','المقدمة','كلمة ترحيبية تعرّف الزائر بملفك وفلسفتك التعليمية.',[['كلمة المعلم/ـة','اكتب رسالة قصيرة ترحب فيها بزوار الملف.'],['الرؤية والرسالة','اذكر رؤيتك ورسالتك التعليمية.']]],
+['s2','🧑‍🏫','السيرة الذاتية','بياناتك المهنية والعلمية بشكل منظم.',[['البيانات الشخصية','الاسم، المؤهل، وسنة التعيين.'],['المؤهلات العلمية','الشهادات والدرجات العلمية.'],['الخبرات','المدارس والمراحل التي عملت بها.']]],
+['s3','🎯','الأهداف المهنية','أهدافك للتطور المهني خلال العام وما بعده.',[['أهداف قصيرة المدى','أهداف هذا العام الدراسي.'],['أهداف بعيدة المدى','خطتك للنمو المهني.']]],
+['s4','🗓️','الجدول المدرسي','جداولك الأسبوعية المعتمدة.',[['جدول الحصص الأسبوعي','أضف صورة الجدول المعتمد.'],['جدول الإشراف والانتظار','مناوبات الإشراف والانتظار.']]],
+['s5','📚','توزيع المنهج','خطط توزيع المنهج وتنفيذها.',[['خطة توزيع المنهج','الخطة الفصلية أو السنوية.'],['متابعة التنفيذ','مدى التقدم في تنفيذ الخطة.']]],
+['s6','🖥️','عروض الدروس','عروضك التقديمية ودروسك التفاعلية.',[['عروض تقديمية','ملفات العروض أو صورها.'],['دروس تفاعلية','روابط الدروس والمحتوى الرقمي.']]],
+['s7','📝','أوراق العمل','أوراق العمل والأنشطة الكتابية.',[['أوراق عمل صفية','نماذج لأوراق العمل المستخدمة.'],['أوراق عمل منزلية','أنشطة وتدريبات خارج الصف.']]],
+['s8','🧒','أعمال الطلاب','نماذج من إنتاج الطلاب.',[['مشاريع الطلاب','مشاريع وبحوث منفذة.'],['دفاتر وتقارير الطلاب','نماذج مختارة من الأعمال.']]],
+['s9','✅','أداء الواجبات الوظيفية','المعيار الأول: الالتزام بالواجبات والمهام الوظيفية.',[['التقيد بالدوام الرسمي','يوضح انتظامك في الحضور والانصراف.'],['تنفيذ الحصص الدراسية','التزامك بتنفيذ الحصص كاملة.'],['المشاركة في الإشراف والانتظار','أدوارك في الإشراف اليومي والمناوبة.']]],
+['s10','🤝','التفاعل مع المجتمع المهني','المعيار الثاني: التعلم والتعاون مع الزملاء.',[['المشاركة في مجتمعات التعلم','لقاءات وورش عمل مع الزملاء.'],['الزيارات المتبادلة','تقارير الزيارات الصفية المتبادلة.'],['الدورات التدريبية','الدورات المنفذة وشهادات الحضور.']]],
+['s11','👨‍👩‍👧','التفاعل مع أولياء الأمور','المعيار الثالث: الشراكة مع الأسرة.',[['التواصل مع أولياء الأمور','رسائل ومجموعات وتقارير التواصل.'],['إشراك الأسرة في التعلم','مبادرات وأنشطة مشتركة.']]],
+['s12','🧩','التنوع في استراتيجيات التدريس','المعيار الرابع: تنويع طرق التدريس.',[['التعلم التعاوني','أمثلة لتطبيقه في الصف.'],['التعلم النشط','أنشطة تفاعلية وتطبيقات عملية.'],['استراتيجيات أخرى','حل المشكلات، الاستقصاء، الألعاب التعليمية.']]],
+['s13','📈','تحسين نتائج المتعلمين','المعيار الخامس: تحليل النتائج وتطويرها.',[['تحليل النتائج','تقارير نتائج الاختبارات وتحليلها.'],['الخطط العلاجية','برامج دعم الطلاب المتعثرين.'],['الخطط الإثرائية','برامج رعاية المتفوقين.']]],
+['s14','🗂️','إعداد وتنفيذ خطة التعلم','المعيار السادس: التخطيط للدروس وتنفيذها.',[['إعداد الدروس','سجل التحضير والأهداف التعليمية.'],['تنفيذ الدروس','صور وشواهد من التنفيذ الصفي.']]],
+['s15','💡','توظيف التقنيات ووسائل التعلم','المعيار السابع: استخدام التقنية والوسائل.',[['التقنيات الرقمية','المنصات والتطبيقات المستخدمة.'],['الوسائل التعليمية','وسائل ومجسمات ومواد محسوسة.']]],
+['s16','🏫','تهيئة البيئة التعليمية','المعيار الثامن: بيئة صفية آمنة ومحفزة.',[['إدارة الصف','قواعد وإجراءات تنظيم الصف.'],['البيئة الصفية','ركن التعلم واللوحات والتنظيم.']]],
+['s17','🧪','تنوع أساليب التقويم','المعيار التاسع: تقويم متنوع ومستمر.',[['التقويم التكويني','أسئلة وأنشطة أثناء الدرس.'],['التقويم الختامي','الاختبارات والمهام الأدائية.'],['أدوات التقويم','سلالم التقدير وقوائم الشطب.']]],
+['ev','📂','الشواهد الجاهزة للتعبئة','بطاقات مستقلة لأهم الشواهد، أضف ما يخصك فقط.',[['صورة من خطة توزيع المنهج',''],['صورة من سجل إعداد الدروس',''],['نموذج من الاختبارات',''],['نموذج من الواجبات',''],['صورة من سجل الدوام',''],['صورة من سجل الإشراف',''],['صورة من سجل الانتظار',''],['صور من الأنشطة التعليمية',''],['نماذج من أعمال الطلاب',''],['صور من الدورات التدريبية',''],['شهادات حضور الدورات',''],['تقارير الزيارات المتبادلة',''],['نماذج من الخطط العلاجية والإثرائية',''],['نماذج من التقارير والنتائج','']]]];
+const init=()=>({c:'#0e9aa7',edit:false,p:{ptitle:'ملف الإنجاز الإلكتروني',name:'اسم المعلم / المعلمة',title:'المسمى الوظيفي',spec:'التخصص',school:'اسم المدرسة',admin:'الإدارة التعليمية',year:'العام الدراسي 1447 – 1448 هـ',intro:'مرحبًا بكم في ملفي الإنجازي. اكتب هنا نبذة تعريفية قصيرة عنك ورسالتك التعليمية.',photo:''},
+ s:D.map(d=>({id:d[0],ic:d[1],title:d[2],intro:d[3],i:d[4].map((x,k)=>({id:'i'+k,t:x[0],d:x[1]||'اكتب وصفًا مختصرًا لما يُطلب من شواهد هذا البند.',e:[]}))}))});
+const AI_URL=''; // ضع هنا رابط الوسيط (Worker) بعد نشره لتفعيل الذكاء الاصطناعي
+let S=init(),P=null,tm,st;
+const DBN=()=>new Promise((r,j)=>{const q=indexedDB.open('teacher-portfolio',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onsuccess=()=>r(q.result);q.onerror=j});
+const save=()=>{S.started=true;clearTimeout(st);st=setTimeout(async()=>{try{const d=await DBN();d.transaction('k','readwrite').objectStore('k').put(JSON.stringify(S),K);$('#sv').textContent='✓ حُفظ تلقائيًا'}catch(e){toast('تعذّر الحفظ، صدّر نسخة احتياطية')}},300)};
+async function boot(){try{const d=await DBN(),v=await new Promise(r=>{const q=d.transaction('k').objectStore('k').get(K);q.onsuccess=()=>r(q.result);q.onerror=()=>r()});if(v)S=JSON.parse(v);else{const o=localStorage.getItem(K);if(o)S=JSON.parse(o)}}catch(e){}S.edit=false;R()}
+function toast(t){clearTimeout(tm);let e=$('#ts');if(!e){e=document.createElement('div');e.id='ts';document.body.append(e)}e.textContent=t;tm=setTimeout(()=>e.remove(),3000)}
+const F=(p,v,tag='span')=>`<${tag} data-p="${p}" ${S.edit?'contenteditable="plaintext-only"':''}>${esc(v)}</${tag}>`;
+function ref(p){const a=p.split('|');if(a[0]=='p')return[S.p,a[1]];let o=S.s.find(x=>x.id==a[1]);if(a.length==3)return[o,a[2]];o=o.i.find(x=>x.id==a[3]);if(a.length==5)return[o,a[4]];o=o.e.find(x=>x.id==a[5]);return[o,a[6]]}
+const sty=()=>{document.documentElement.style.setProperty('--c',S.c)};
+const cnt=()=>S.s.reduce((n,s)=>n+s.i.reduce((m,i)=>m+i.e.length,0),0);
+function home(){const p=S.p;return (S.started?'':`<section class="card" style="text-align:center;margin-bottom:20px"><h3 class="t">👋 مرحبًا بك في ملف الإنجاز الإلكتروني</h3><p class="mu">ابدأ ملفك الخاص. بياناتك تُحفظ تلقائيًا على متصفحك ولا يراها أي معلم آخر.</p><button class="p" data-act="new">✨ إنشاء ملف إنجاز جديد</button> <button data-act="impf">📥 استيراد نسخة احتياطية</button></section>`)+`<section class="hero"><div class="ph" style="${p.photo?`background-image:url(${p.photo})`:''}" data-act="photo" title="الصورة الشخصية (اختيارية)">${p.photo?'':'👤'}</div><div><h1>${F('p|ptitle',p.ptitle)}</h1><h2>${F('p|name',p.name)}</h2><div class="tags"><span>${F('p|title',p.title)}</span><span>${F('p|spec',p.spec)}</span><span>🏫 ${F('p|school',p.school)}</span><span>${F('p|admin',p.admin)}</span><span>📅 ${F('p|year',p.year)}</span></div><p>${F('p|intro',p.intro)}</p><small>عدد الشواهد المضافة: ${cnt()}</small></div></section>
+<div class="grid"><div class="scw"><a class="sc" href="#maker" style="border-color:var(--c)"><i>✨</i><b>صانع الشواهد الذكي</b><small>حوّل تقاريرك إلى شواهد احترافية</small></a></div>${S.s.map(s=>`<div class="scw"><a class="sc" href="#${s.id}"><i>${s.ic}</i><b>${esc(s.title)}</b><small>${s.i.length} بنود · ${s.i.reduce((n,i)=>n+i.e.length,0)} شواهد</small></a><div class="ctl"><button data-act="up" data-s="${s.id}">▲</button><button data-act="dn" data-s="${s.id}">▼</button><button data-act="delS" data-s="${s.id}">🗑</button></div></div>`).join('')}</div>
+<p class="ed2"><button class="p" data-act="addS">+ إضافة قسم جديد</button></p>`}
+function ev(s,i,e){const m=e.kind=='img'?`<div class="m" data-act="open" data-s="${s.id}" data-i="${i.id}" data-e="${e.id}" style="background-image:url(${e.data})"></div>`:e.kind=='link'?`<a class="m" href="${esc(e.url)}" target="_blank" rel="noopener">🔗</a>`:`<div class="m" data-act="open" data-s="${s.id}" data-i="${i.id}" data-e="${e.id}">${e.kind=='pdf'?'📄':e.kind=='rep'?'📋':'📎'}</div>`;
+const b=`${s.id}|i|${i.id}|e|${e.id}`;return `<figure class="ev">${m}<figcaption><b>${F('s|'+s.id+'|i|'+i.id+'|e|'+e.id+'|name',e.name,'div')}</b><small>${F('s|'+s.id+'|i|'+i.id+'|e|'+e.id+'|desc',e.desc||'وصف الشاهد','small')}</small><span class="ed2">${!/link|rep/.test(e.kind)?`<button data-act="repl" data-s="${s.id}" data-i="${i.id}" data-e="${e.id}" data-k="${e.kind}">استبدال</button> `:''}<button data-act="delE" data-s="${s.id}" data-i="${i.id}" data-e="${e.id}">حذف</button></span></figcaption></figure>`}
+function sec(s){const x=S.s.findIndex(a=>a.id==s.id),pv=S.s[x-1],nx=S.s[x+1],q=`data-s="${s.id}"`;
+return `<div class="bc"><a href="#home">الرئيسية</a> / ${esc(s.title)}</div><h3 class="t">${s.ic} ${F('s|'+s.id+'|title',s.title)}</h3><p class="mu">${F('s|'+s.id+'|intro',s.intro,'span')}</p>
+<div class="cards">${s.i.map(i=>`<article class="card"><h4>${F('s|'+s.id+'|i|'+i.id+'|t',i.t)}<button class="ed2" data-act="delI" ${q} data-i="${i.id}">🗑</button></h4><p class="mu">${F('s|'+s.id+'|i|'+i.id+'|d',i.d)}</p>
+${i.e.length?`<div class="evs">${i.e.map(e=>ev(s,i,e)).join('')}</div>`:'<div class="empty">📥 مكان الشواهد — لم يُضف شاهد بعد<br><small>صورة · PDF · مستند · رابط · وصف</small></div>'}
+<div class="add"><button data-act="add" ${q} data-i="${i.id}" data-k="img">🖼 صورة</button><button data-act="add" ${q} data-i="${i.id}" data-k="pdf">📄 PDF</button><button data-act="add" ${q} data-i="${i.id}" data-k="doc">📎 مستند</button><button data-act="link" ${q} data-i="${i.id}">🔗 رابط</button></div></article>`).join('')}</div>
+<p class="ed2"><button class="p" data-act="addI" ${q}>+ إضافة بند</button></p>
+<div class="nv">${pv?`<a class="btn" href="#${pv.id}">→ ${esc(pv.title)}</a>`:'<span></span>'}${nx?`<a class="btn p" href="#${nx.id}">${esc(nx.title)} ←</a>`:'<a class="btn p" href="#home">الرئيسية</a>'}</div>`}
+function menu(){const h=location.hash.slice(1)||'home';$('#dr').innerHTML=`<a href="#home" class="${h=='home'?'on':''}">🏠 الرئيسية</a><a href="#maker" class="${h=='maker'?'on':''}">✨ صانع الشواهد الذكي</a>`+S.s.map(s=>`<a href="#${s.id}" class="${h==s.id?'on':''}">${s.ic} ${esc(s.title)}</a>`).join('')}
+function R(keep){const y=scrollY,h=location.hash.slice(1)||'home',s=S.s.find(x=>x.id==h);$('#m').innerHTML=h=='maker'?maker():s?sec(s):home();const fr=$('#pv');if(fr)fr.srcdoc=MK.html;document.body.classList.toggle('ed',S.edit);document.querySelector('.tg').textContent=S.edit?'✅ إنهاء التعديل':'✏️ وضع التعديل';sty();menu();document.title=(s?s.title+' | ':'')+S.p.ptitle;keep?scrollTo(0,y):scrollTo(0,0)}
+addEventListener('hashchange',()=>{$('#dr').classList.remove('o');R()});
+document.addEventListener('focusout',e=>{const p=e.target.dataset&&e.target.dataset.p;if(!p)return;const[o,k]=ref(p);o[k]=e.target.textContent.trim();save();menu()});
+function modal(h){$('#md').innerHTML='<div class="box">'+h+'</div>';$('#md').hidden=false}
+const pick=(k,o)=>{P=o;const f=$('#fi');f.accept=k=='img'?'image/*':k=='pdf'?'application/pdf':'.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.pdf';f.click()};
+const rd=f=>new Promise(r=>{const a=new FileReader();a.onload=()=>r(a.result);a.readAsDataURL(f)});
+function cimg(f,m){return new Promise(r=>{const im=new Image();im.onload=()=>{const k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);r(c.toDataURL('image/jpeg',.72))};im.src=URL.createObjectURL(f)})}
+$('#fi').onchange=async ev=>{const f=ev.target.files[0];ev.target.value='';if(!f||!P)return;const o=P;if(o.imp){try{const j=JSON.parse(await f.text());if(!Array.isArray(j.s)||!j.p)throw 0;S=j;S.started=true;S.edit=false;save();$('#md').hidden=true;R();toast('تم استيراد الملف')}catch(e){toast('ملف غير صالح')}return}
+ if(o.kind!='img'&&f.size>4e6)return toast('الحد الأقصى للملف 4 ميجابايت');
+ const d=o.kind=='img'?await cimg(f,o.photo?400:1000):await rd(f);
+ if(o.mk){if(MK.imgs.length<4)MK.imgs.push(d);R(1);return}if(o.photo)S.p.photo=d;else{const it=S.s.find(s=>s.id==o.s).i.find(i=>i.id==o.i);if(o.e){const e=it.e.find(x=>x.id==o.e);e.data=d;e.name=f.name}else it.e.push({id:uid(),kind:o.kind,name:f.name,desc:'',data:d})}
+ save();R(1)};
+function blob(d){const[h,b]=d.split(','),m=h.match(/:(.*?);/)[1],u=atob(b),a=new Uint8Array(u.length);for(let i=0;i<u.length;i++)a[i]=u.charCodeAt(i);return URL.createObjectURL(new Blob([a],{type:m}))}
+document.addEventListener('click',ev=>{
+ if(ev.target.closest('[data-act=prt]')){(ev.target.closest('#lb')?$('#rp'):$('#pv')).contentWindow.print();return}
+ if(ev.target.id=='md'||ev.target.closest('#lb'))return void($('#md').hidden=ev.target.id=='md'?true:$('#md').hidden,$('#lb').hidden=true);
+ const b=ev.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,d=b.dataset,sc=S.s.find(s=>s.id==d.s),it=sc&&sc.i.find(i=>i.id==d.i);
+ if(/^del|reset$/.test(a)&&!b.dataset.sure){b.dataset.sure=1;const t=b.textContent;b.textContent='تأكيد؟';setTimeout(()=>{delete b.dataset.sure;b.textContent=t},3000);return}
+ if(a=='menu')$('#dr').classList.toggle('o');
+ else if(a=='top')scrollTo(0,0);
+ else if(a=='edit'){S.edit=!S.edit;R(1)}
+ else if(a=='photo'){if(S.edit)pick('img',{photo:1,kind:'img'})}
+ else if(a=='add')pick(d.k,{s:d.s,i:d.i,kind:d.k});
+ else if(a=='repl')pick(d.k,{s:d.s,i:d.i,e:d.e,kind:d.k});
+ else if(a=='link'){P={s:d.s,i:d.i};modal('<h3>إضافة رابط</h3><input id="lu" dir="ltr" placeholder="https://..."><input id="ln" placeholder="عنوان الرابط"><button class="p" data-act="lok">إضافة</button>')}
+ else if(a=='lok'){let u=$('#lu').value.trim();if(!u)return;if(!/^https?:\/\//.test(u))u='https://'+u;S.s.find(s=>s.id==P.s).i.find(i=>i.id==P.i).e.push({id:uid(),kind:'link',name:$('#ln').value||'رابط',desc:'',url:u});$('#md').hidden=true;save();R(1)}
+ else if(a=='delE'){it.e=it.e.filter(e=>e.id!=d.e);save();R(1)}
+ else if(a=='delI'){sc.i=sc.i.filter(i=>i.id!=d.i);save();R(1)}
+ else if(a=='addI'){sc.i.push({id:uid(),t:'بند جديد',d:'اكتب وصفًا مختصرًا لما يُطلب من شواهد هذا البند.',e:[]});save();R(1)}
+ else if(a=='addS'){S.s.push({id:uid(),ic:'📁',title:'قسم جديد',intro:'وصف مختصر للقسم.',i:[{id:uid(),t:'بند جديد',d:'اكتب وصفًا مختصرًا.',e:[]}]});save();R(1)}
+ else if(a=='delS'){S.s=S.s.filter(s=>s.id!=d.s);save();R(1)}
+ else if(a=='up'||a=='dn'){const i=S.s.indexOf(sc),j=i+(a=='up'?-1:1);if(S.s[j]){[S.s[i],S.s[j]]=[S.s[j],S.s[i]];save();R(1)}}
+ else if(a=='open'){const e=it.e.find(x=>x.id==d.e);if(e.kind=='img')$('#lb').innerHTML=`<img src="${e.data}" alt="${esc(e.name)}">`;else if(e.kind=='pdf')$('#lb').innerHTML=`<embed src="${blob(e.data)}" type="application/pdf">`;else if(e.kind=='rep'){$('#lb').innerHTML='<div class="lbt"><button class="p" data-act="prt">🖨 طباعة / PDF</button><button>✕ إغلاق</button></div><iframe id="rp"></iframe>';$('#rp').srcdoc=e.data}else{window.open(blob(e.data),'_blank');return}$('#lb').hidden=false}
+ else if(a=='set')modal(`<h3>الإعدادات</h3><p class="mu">يُحفظ ملفك تلقائيًا على هذا المتصفح فقط.</p><label>اللون الرئيسي <input type="color" id="cc" value="${S.c}" style="height:44px"></label><p><button class="p" data-act="exp">📤 تصدير نسخة احتياطية</button> <button data-act="impf">📥 استيراد نسخة</button></p><p><button data-act="newreset">✨ إنشاء ملف إنجاز جديد</button></p><small class="mu">احتفظ بنسخة احتياطية قبل إنشاء ملف جديد أو تغيير الجهاز.</small>`);
+ else if(a=='exp'){const u=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='ملف-الإنجاز-'+new Date().toISOString().slice(0,10)+'.json';l.click();toast('تم تصدير النسخة الاحتياطية')}
+ else if(a=='impf'){P={imp:1};const f=$('#fi');f.accept='.json,application/json';f.click()}
+ else if(a=='new'||a=='newreset'){S=init();S.started=true;S.edit=true;save();$('#md').hidden=true;location.hash='home';R()}
+ else if(a=='mkimg')pick('img',{mk:1,kind:'img'});
+ else if(a=='mkdi'){MK.imgs.splice(+d.n,1);R(1)}
+ else if(a=='mkai')aiRun();
+ else if(a=='mkundo'){MK.v=MK.bak;MK.bak=null;R(1)}
+ else if(a=='mkgen'){if(!MK.v.title)return toast('اكتب عنوان الشاهد أولًا');MK.html=report();MK.view=1;R()}
+ else if(a=='mkback'){MK.view=0;R(1)}
+ else if(a=='mksave'){const[x,y]=$('#tg').value.split('|');S.s.find(s=>s.id==x).i.find(i=>i.id==y).e.push({id:uid(),kind:'rep',name:MK.v.title,desc:TY[MK.type][0]+(MK.v.date?' – '+MK.v.date:''),data:MK.html});save();toast('تم حفظ الشاهد في ملفك');location.hash=x}});
+document.addEventListener('input',e=>{if(e.target.id=='cc'){S.c=e.target.value;sty();save()}const k=e.target.dataset&&e.target.dataset.mk;if(k){if(k=='type')MK.type=e.target.value;else MK.v[k]=e.target.value}});
+const TY={act:['تقرير نشاط تعليمي',['توثيق النشاط بالصور وعينات من أعمال الطلاب','تكرار النشاط وتطويره بما يناسب مستويات الطلاب']],visit:['تقرير زيارة تبادلية',['الاستفادة من الممارسات الجيدة التي لوحظت في الزيارة','تطبيق ما تم الاتفاق عليه ومتابعة أثره']],course:['تقرير دورة تدريبية',['تطبيق مهارات الدورة في الحصص الدراسية','نقل الخبرة لزملاء القسم عبر ورشة داخلية']],remed:['خطة علاجية',['متابعة تقدم الطلاب دوريًا بعد التنفيذ','إعادة قياس المهارات المستهدفة وتعديل الخطة عند الحاجة']],enrich:['خطة إثرائية',['توسيع البرنامج ليشمل مهارات إضافية','عرض نتاج الطلاب المتميزين في المدرسة']],res:['تقرير تحليل نتائج',['إعداد خطط علاجية للمهارات الأقل تحقيقًا','متابعة النتائج في الاختبار القادم']],par:['تقرير تواصل مع أولياء الأمور',['استمرار التواصل الدوري مع أولياء الأمور','توثيق الملاحظات والمتابعة معهم']],init:['تقرير مبادرة أو مشروع',['قياس أثر المبادرة على الطلاب','تعميم التجربة على فصول أخرى']]};
+async function aiRun(){const v=MK.v;if(!(v.goals||v.done||v.result))return toast('اكتب الأهداف أو الإجراءات أو النتائج أولًا');MK.busy=1;R(1);try{const r=await fetch(AI_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:TY[MK.type][0],title:v.title||'',cls:v.cls||'',goals:v.goals||'',done:v.done||'',result:v.result||'',recs:v.recs||''})});if(!r.ok)throw 0;const j=await r.json();MK.bak={...v};['goals','done','result','recs'].forEach(k=>{if(typeof j[k]=='string'&&j[k].trim()&&v[k])v[k]=j[k]});toast('تمت إعادة الصياغة، راجعها قبل الاعتماد')}catch(e){toast('تعذّر الاتصال بالخدمة الذكية')}MK.busy=0;R(1)}
+let MK={type:'act',imgs:[],v:{},view:0,html:''};
+function maker(){const bc='<div class="bc"><a href="#home">الرئيسية</a> / الصانع الذكي</div>';
+if(MK.view)return bc+`<h3 class="t">✨ الشاهد الجاهز</h3><iframe id="pv"></iframe><div class="card"><label>حفظ في ملف الإنجاز ضمن البند:<select id="tg">${S.s.map(s=>s.i.map(i=>`<option value="${s.id}|${i.id}">${esc(s.title)} ← ${esc(i.t)}</option>`).join('')).join('')}</select></label><button class="p" data-act="mksave">💾 حفظ في الملف</button> <button data-act="prt">🖨 طباعة / PDF</button> <button data-act="mkback">✏️ تعديل البيانات</button></div>`;
+const f=(k,l,ta,ph='')=>ta?`<label>${l}<textarea data-mk="${k}" rows="3" placeholder="${ph}">${esc(MK.v[k]||'')}</textarea></label>`:`<label>${l}<input data-mk="${k}" ${k=='date'?'type="date"':''} value="${esc(MK.v[k]||'')}" placeholder="${ph}"></label>`;
+return bc+`<h3 class="t">✨ صانع الشواهد الذكي</h3><p class="mu">اكتب معلومات مختصرة، وسيحوّلها إلى شاهد منسّق بصيغة تقرير رسمي جاهز للطباعة أو الحفظ في ملفك. يعمل بدون إنترنت ولا يضيف أي معلومة لم تكتبها.</p><div class="card"><label>نوع الشاهد<select data-mk="type">${Object.keys(TY).map(k=>`<option value="${k}" ${k==MK.type?'selected':''}>${TY[k][0]}</option>`).join('')}</select></label>${f('title','عنوان الشاهد',0,'مثال: نشاط القراءة الجماعية')}<div class="two">${f('date','التاريخ')}${f('cls','الصف / المادة',0)}</div>${f('who','المستفيدون (العدد أو الفئة)',0)}${f('goals','الأهداف (كل هدف في سطر)',1)}${f('done','ما تم تنفيذه (كل إجراء في سطر)',1)}${f('result','النتائج والأثر',1)}<div class="two">${f('before','قياس قبل التنفيذ (رقم اختياري)',0)}${f('after','قياس بعد التنفيذ (رقم اختياري)',0)}</div>${f('recs','التوصيات (اتركها فارغة لاقتراح توصيات عامة قابلة للتعديل)',1)}<div class="th">${MK.imgs.map((m,n)=>`<span><img src="${m}"><button data-act="mkdi" data-n="${n}">✕</button></span>`).join('')}</div><button data-act="mkimg">🖼 إضافة صور (حتى 4)</button> ${AI_URL?`<button data-act="mkai" ${MK.busy?'disabled':''}>${MK.busy?'⏳ جارٍ التحسين...':'🤖 تحسين الصياغة بالذكاء الاصطناعي'}</button>${MK.bak?' <button data-act="mkundo">↩️ تراجع</button>':''} `:''}<button class="p" data-act="mkgen">✨ إنشاء الشاهد</button>${AI_URL?'<p class="mu"><small>التحسين بالذكاء الاصطناعي يرسل النصوص فقط (دون الصور) لإعادة صياغتها، فتجنّب كتابة أسماء الطلاب. راجع النتيجة قبل اعتمادها.</small></p>':''}</div>`}
+function report(){const v=MK.v,T=TY[MK.type],p=S.p,c=S.c,L=x=>(x||'').split('\n').map(s=>s.trim()).filter(Boolean),ol=a=>a.length?'<ol>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ol>':'',H=(h,x)=>x?`<h2>${h}</h2>${x}`:'',g=L(v.goals),b=parseFloat(v.before),a=parseFloat(v.after),imp=b>0&&!isNaN(a)?Math.round((a-b)/b*100):null,rs=L(v.recs).length?L(v.recs):T[1];
+const row=(k,x)=>x?`<td>${k}</td><td>${esc(x)}</td>`:'';const rows=[[['المعلم/ـة',p.name],['التخصص',p.spec]],[['المدرسة',p.school],['الإدارة',p.admin]],[['العام الدراسي',p.year],['التاريخ',v.date]],[['الصف / المادة',v.cls],['المستفيدون',v.who]]].map(r=>`<tr>${row(...r[0])||'<td></td><td></td>'}${row(...r[1])||'<td></td><td></td>'}</tr>`).join('');
+const intro=`يوثّق هذا ${T[0]}${v.cls?' ('+esc(v.cls)+')':''}${g[0]?' الذي يهدف إلى '+esc(g[0]):''}${v.date?'، ونُفِّذ بتاريخ '+esc(v.date):''}${v.who?'، بمشاركة '+esc(v.who):''}.`;
+const res=(v.result?`<p>${esc(v.result).replace(/\n/g,'<br>')}</p>`:'')+(imp!==null?`<p><b>مؤشر التغيّر:</b> من ${b} إلى ${a} (${imp>=0?'+':''}${imp}%)</p>`:'');
+return `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font-family:Tahoma,Arial,sans-serif;margin:0;color:#12323a;line-height:1.9}.pg{padding:24px 34px;border-top:10px solid ${c}}h1{color:${c};font-size:24px;margin:6px 0}h2{color:${c};font-size:16px;border-right:4px solid ${c};padding-right:8px;margin:16px 0 4px}table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}td{border:1px solid #cfe0e3;padding:4px 8px}td:nth-child(odd){background:#eaf6f7;font-weight:bold;width:14%}.im{display:grid;grid-template-columns:1fr 1fr;gap:8px}.im img{width:100%;border-radius:8px;border:1px solid #cfe0e3}.sg{display:flex;justify-content:space-around;margin-top:36px;font-size:14px}.k{font-size:12px;color:#5d7479}@page{size:A4;margin:10mm}</style></head><body><div class="pg"><div class="k">${esc(p.ptitle)}</div><h1>${esc(v.title)}</h1><div class="k">${T[0]}</div><table>${rows}</table><p>${intro}</p>${H('الأهداف',ol(g))}${H('الإجراءات والتنفيذ',ol(L(v.done)))}${H('النتائج والأثر',res)}${H(v.recs?'التوصيات':'التوصيات المقترحة',ol(rs))}${MK.imgs.length?H('الصور والشواهد','<div class="im">'+MK.imgs.map(m=>`<img src="${m}">`).join('')+'</div>'):''}<div class="sg"><div>المعلم/ـة<br>${esc(p.name)}<br>التوقيع: ........</div><div>مدير/ـة المدرسة<br>الاسم: ........<br>التوقيع: ........</div></div></div></body></html>`}
+boot();
+</script>
+</body>
+</html>
